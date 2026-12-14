@@ -6,20 +6,15 @@ I'm currently pursuing a degree in Information Systems at Utah State University.
 
 I'm passionate about using technology and data to solve business problems, improve processes, and make better decisions.
 
-Technical Skills
+Technical Skills:
 
 Data Analysis: Microsoft Excel, Tableau
-
 Databases: SQL, SQL Server
-
 Programming: Python
-
 Business Tools: Microsoft Office, Power BI
 
-Connect With Me
+Connect With Me:
 
 LinkedIn: https://www.linkedin.com/in/jason-borgholthaus-216099291/
-
 Tableau Public: https://public.tableau.com/app/profile/jason.borgholthaus/vizzes
-
 Email: jason.borgholthaus@usu.edu
