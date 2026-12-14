@@ -8,10 +8,7 @@ I'm passionate about using technology and data to solve business problems, impro
 
 Technical Skills:
 
-Data Analysis: Microsoft Excel, Tableau
-Databases: SQL, SQL Server
-Programming: Python
-Business Tools: Microsoft Office, Power BI
+Microsoft Excel, Tableau, SQL, Python, Microsoft Office, Power BI
 
 Connect With Me:
 
