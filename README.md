@@ -15,3 +15,11 @@ Databases: SQL, SQL Server
 Programming: Python
 
 Business Tools: Microsoft Office, Power BI
+
+Connect With Me
+
+LinkedIn: https://www.linkedin.com/in/jason-borgholthaus-216099291/
+
+Tableau Public: https://public.tableau.com/app/profile/jason.borgholthaus/vizzes
+
+Email: jason.borgholthaus@usu.edu
